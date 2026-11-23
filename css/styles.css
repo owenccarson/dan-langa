@@ -1,3 +1,11 @@
+@font-face {
+  font-family: 'AlrightOkay';
+  src: url('/assets/font/AlrightOkay-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg: #f3eee6;
   --bg-item: #f3eee6;
@@ -13,7 +21,7 @@
   --radius: 18px;
   --font-sans: "IBM Plex Mono", system-ui, sans-serif;
   --font-serif: "Cardo", Georgia, serif;
-  --font-hw: "Reenie Beanie", cursive;
+  --font-hw: "AlrightOkay", "Reenie Beanie", cursive;
   --w: 800px;
 }
 
@@ -25,14 +33,6 @@
 
 html {
   scroll-behavior: smooth;
-}
-
-@font-face {
-  font-family: 'AlrightOkay';
-  src: url('/assets/font/AlrightOkay-Regular.otf') format('opentype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
 }
 
 body {
