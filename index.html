@@ -13,6 +13,7 @@
     href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Reenie+Beanie&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/livingroom.css">
 </head>
 
 <body data-page="home">
@@ -41,10 +42,31 @@
         <a href="newsletter.html">Newsletter ↗</a>
       </nav>
     </aside>
-    <main style="transform:translateY(-10vh)" class="content" id="main">
-      <div style="align-self:flex-start; width:100%;"><img src="./assets/images/computers.png"></img></div>
-      <p style="font-size:.75rem; align-self:center;max-width:400px;"><strong>Dan Langa</strong> is a Northampton, MA-based composer, producer, recording and mix engineer primarily
-        focused on electroacoustic music that explores vivid, bold textures.</p>
+    <main class="content" id="main">
+      <div class="room-container">
+        <img class="room-bg" src="./assets/images/living-room/diorama-emptywindow-dooredit.png" />
+        <video autoplay loop muted playsinline width="25%" class="grass-window">
+          <source src="/assets/images/living-room/grass-window.mp4" type="video/mp4">
+          n/a
+        </video>
+        <a href="./releases" class="room-item cassette02">
+          <img class="room-item" src="./assets/images/living-room/cassette02.png" />
+        </a>
+        <a href="./contact.html" class="room-item etch">
+          <img class="room-item" src="./assets/images/living-room/etch.png" />
+        </a>
+        <a href="./releases" class="room-item cassette01">
+          <img class="room-item" src="./assets/images/living-room/cassette01.png" />
+        </a>
+        <a href="./fugue-state" class="room-item poster">
+          <img class="room-item" src="./assets/images/living-room/poster.png" />
+        </a>
+        <div class="intro-card">
+          <strong>Dan Langa</strong> is a Northampton,
+          MA-based composer, producer, recording and mix engineer primarily
+          focused on electroacoustic music that explores vivid, bold textures.
+        </div>
+      </div>
 
     </main>
   </div>
