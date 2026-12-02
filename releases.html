@@ -18,28 +18,12 @@
     <link rel="icon" type="image/png" sizes="16x16" href="./assets/images/favicon_io/favicon-16x16.png">
     <link rel="manifest" href="./assets/images/favicon_io/site.webmanifest">
     <style>
+        .item {
+            padding: 1rem 0px 0px 0px;
 
+        }
     </style>
 </head>
-<script>
-    document.addEventListener('click', (e) => {
-        const toggle = e.target.closest('[data-toggle]');
-        if (!toggle) return;
-
-        const item = toggle.closest('.item');
-        const details = item.querySelector('.details');
-
-        const isOpen = item.classList.toggle('is-open');
-        toggle.setAttribute('aria-expanded', isOpen);
-        details.inert = !isOpen;
-    });
-</script>
-<style>
-    .item {
-        padding: 1rem 0px 0px 0px;
-
-    }
-</style>
 
 <body data-page="home">
     <!--mobile only-->
@@ -62,26 +46,120 @@
                 <a href="projects.html">Projects</a>
                 <a href="compositions.html">Compositions</a><a href="credits.html">Credits</a>
                 <a href="dates.html">Dates</a>
-                 <div style="height:20px"></div>
+                <div style="height:20px"></div>
                 <a href="about.html">About</a>
                 <a href="contact.html">Contact</a>
                 <div style="height:20px"></div>
-  <a href="https://danlanga.bandcamp.com/merch" target="_blank">Store ↗</a>
-        <a href="https://danlanga.us16.list-manage.com/subscribe?u=081a6517eb65f5830fa1c7b0c&id=927f4ac011"
-          target="_blank">Newsletter ↗</a>
+                <a href="https://danlanga.bandcamp.com/merch" target="_blank">Store ↗</a>
+                <a href="https://danlanga.us16.list-manage.com/subscribe?u=081a6517eb65f5830fa1c7b0c&id=927f4ac011"
+                    target="_blank">Newsletter ↗</a>
             </nav>
         </aside>
         <main class="content" id="main">
             <header class="hero">
                 <h1>Releases</h1>
             </header>
+            <!--
+            ============================================================
+            HOW TO ADD A NEW RELEASE
+            ============================================================
+            1. Put your cover image in:   assets/images/
+               Put your audio files in:   assets/audio/your_release_folder/
+
+            2. Below, find "COPY FROM HERE" and "STOP COPYING HERE".
+               Select everything between those two lines and copy it.
+
+            3. Find the line "NEW RELEASES GO BELOW THIS LINE" and paste
+               right under it. This puts the newest release at the top.
+
+            4. Replace everything written in CAPITALS inside [BRACKETS],
+               including the brackets themselves.
+               Example:  <h2>[RELEASE TITLE]</h2>  becomes  <h2>Ochre</h2>
+
+            5. Save the file, open the page in your browser, and check that
+               the image shows, each track plays, the link works, and the
+               About button opens.
+
+            TIPS
+            - Only change the bracketed text. Keep the < > symbols and
+              quotation marks exactly as they are.
+            - File names must match exactly, including capital letters,
+              spaces, punctuation and the ending (.mp3, .avif, .jpg).
+            - If a title contains a double quote ("), type &quot; instead
+              when it is inside data-title="..." , aria-label="..." or alt="..."
+            - Text between the arrow-style comment markers is a note for
+              people. It does not appear on the page.
+            ============================================================
+            -->
+
+            <!-- The <template> tags keep the blank copy hidden on the website.
+                 Do not fill in this original. Fill in your pasted copy. -->
+            <template>
+            <!-- ========== COPY FROM HERE ========== -->
+            <article class="item">
+
+                <!-- COVER IMAGE: the image file name, and the title for screen readers -->
+                <div class="img">
+                    <img src="./assets/images/[IMAGE FILE NAME]" alt="[RELEASE TITLE] cover">
+                </div>
+
+                <!-- TITLE AND YEAR -->
+                <div class="release">
+                    <h2>[RELEASE TITLE]</h2>
+                    <p>[YEAR]</p>
+
+                    <!-- TRACKS: each track is one block from <p> to </p>.
+                         For more tracks, copy that whole block and paste it below.
+                         For a single, keep just one. The track name appears 3 times. -->
+                    <div class="tracks">
+                        <p><button type="button" class="track-btn"
+                                data-src="assets/audio/[FOLDER NAME]/[AUDIO FILE NAME].mp3"
+                                data-title="[TRACK NAME]"
+                                aria-label="Play [TRACK NAME]">▶</button> [TRACK NAME]</p>
+                    </div>
+                </div>
+
+                <!-- BUY / LISTEN LINK: paste the full web address (starts with https://).
+                     Link text examples: Bandcamp, Download / Stream, Buy / Stream -->
+                <a target="_blank" href="[FULL WEB ADDRESS]">[LINK TEXT] ↗</a>
+
+                <!-- ABOUT BUTTON: no changes needed -->
+                <div class="release-btn">
+                    <button type="button" class="btn about-btn" data-toggle aria-expanded="false">About</button>
+                </div>
+
+                <!-- ABOUT TEXT: shown when someone clicks "About".
+                     <p>...</p> is a paragraph. <br> starts a new line.
+                     "col" is a column. If you don't need the second column,
+                     delete its <p>...</p> line but keep the "col" div. -->
+                <div class="details" inert>
+                    <div class="details-inner">
+                        <div class="details-columns">
+                            <div class="col">
+                                <p>released [MONTH DAY, YEAR]
+                                    <br><br>
+                                    [DESCRIPTION]
+                                </p>
+                            </div>
+                            <div class="col">
+                                <p>[CREDITS, FOR EXAMPLE: mixed and mastered by NAME]</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <!-- ========== STOP COPYING HERE ========== -->
+            </template>
+
+            <!-- ********** NEW RELEASES GO BELOW THIS LINE ********** -->
+
             <!-- Sister in Red / Stilt -->
             <article class="item">
                 <div class="img">
                     <img src="./assets/images/sister.avif" alt="Sister in Red / Stilt cover">
                 </div>
                 <div class="release">
-                    <h3>Sister in Red / Stilt</h3>
+                    <h2>Sister in Red / Stilt</h2>
                     <p>2025</p>
                     <div class="tracks">
                         <p><button type="button" class="track-btn"
@@ -157,7 +235,7 @@
                     <img src="./assets/images/war.avif" alt="War of Attrition (feat. Hauzu) cover">
                 </div>
                 <div class="release">
-                    <h3>War of Attrition (feat. Hauzu)</h3>
+                    <h2>War of Attrition (feat. Hauzu)</h2>
                     <p>2024</p>
                     <div class="tracks">
                         <p><button type="button" class="track-btn"
@@ -200,7 +278,7 @@
                     <img src="./assets/images/alright.avif" alt="I'm Alright, I'm OK (Reworks) cover">
                 </div>
                 <div class="release">
-                    <h3>I'm Alright, I'm OK (Reworks)</h3>
+                    <h2>I'm Alright, I'm OK (Reworks)</h2>
                     <p>2024</p>
                     <div class="tracks">
                         <p><button type="button" class="track-btn"
@@ -245,7 +323,7 @@
                                     <br><br>
                                     'want of a bird - Nyokabi Kariũki remix'
                                     Produced by Nyokabi Kariũki
-                                    Mixed by Dan Langa
+                                    Mixed by Dan Langa</p>
                             </div>
                             <div class="col">
                                 <p>
@@ -254,7 +332,7 @@
                                     <br><br>
                                     Art by Luca Civita & Justin Cook
                                 </p>
-                                </p>
+                               
                                 <br>
 
                             </div>
@@ -269,7 +347,7 @@
                     <img src="assets/images/a1884584814_1x1_700.avif" alt="I'm Alright, I'm OK cover">
                 </div>
                 <div class="release">
-                    <h3>I'm Alright, I'm OK</h3>
+                    <h2>I'm Alright, I'm OK</h2>
                     <p>2022</p>
                     <div class="tracks">
                         <p><button type="button" class="track-btn"
@@ -417,7 +495,7 @@
                     <img src="./assets/images/ochre.avif" alt="Ochre cover">
                 </div>
                 <div class="release">
-                    <h3>Ochre</h3>
+                    <h2>Ochre</h2>
                     <p>2021</p>
                     <div class="tracks">
                         <p><button type="button" class="track-btn" data-src="assets/audio/ochre/Dan Langa - Ochre.mp3"
@@ -460,7 +538,7 @@
                     <img src="./assets/images/swell.avif" alt="Swell (feat. Sam Johnson) cover">
                 </div>
                 <div class="release">
-                    <h3>Swell (feat. Sam Johnson)</h3>
+                    <h2>Swell (feat. Sam Johnson)</h2>
                     <p>2020</p>
                     <div class="tracks">
                         <p><button type="button" class="track-btn" data-src="assets/audio/swell/swell.mp3"
@@ -505,7 +583,7 @@
                     <img src="./assets/images/5th.avif" alt="5th & William cover">
                 </div>
                 <div class="release">
-                    <h3>5th & William</h3>
+                    <h2>5th & William</h2>
                     <p>2019</p>
                     <div class="tracks">
                         <p><button type="button" class="track-btn" data-src="assets/audio/5th/5th & William.mp3"
@@ -559,103 +637,7 @@
             aria-label="Seek">
         <span class="player-time" id="player-duration">0:00</span>
     </div>
-    <script>
-        // One shared audio element drives both the track buttons and the sticky player.
-        (() => {
-            const audio = new Audio();
-            audio.preload = 'none';
-            const player = document.getElementById('player');
-            const pToggle = document.getElementById('player-toggle');
-            const pTitle = document.getElementById('player-title');
-            const pRelease = document.getElementById('player-release');
-            const pSeek = document.getElementById('player-seek');
-            const pTime = document.getElementById('player-time');
-            const pDur = document.getElementById('player-duration');
-
-            let current = null;   // the track button that is loaded
-            let seeking = false;
-
-            const fmt = (t) => {
-                if (!isFinite(t)) return '0:00';
-                const m = Math.floor(t / 60), s = Math.floor(t % 60);
-                return m + ':' + String(s).padStart(2, '0');
-            };
-
-    const setBtn = (btn, playing) => {
-    btn.setAttribute('aria-label', (playing ? 'Pause ' : 'Play ') + btn.dataset.title);
-    btn.classList.toggle('is-playing', playing);
-};
-
-const sync = () => {
-    const playing = !audio.paused && !audio.ended;
-    if (current) setBtn(current, playing);
-    pToggle.setAttribute('aria-label', playing ? 'Pause' : 'Play');
-};
-            const showPlayer = () => {
-                player.inert = false;
-                player.classList.add('is-active');
-                document.body.classList.add('has-player');
-            };
-
-            const play = () => audio.play().catch(() => {
-                pTitle.textContent = 'Couldn\u2019t load ' + (current ? current.dataset.title : 'track');
-                sync();
-            });
-
-            document.addEventListener('click', (e) => {
-                const btn = e.target.closest('.track-btn');
-                if (!btn) return;
-
-                // Same track: toggle pause / resume
-                if (btn === current) {
-                    audio.paused ? play() : audio.pause();
-                    return;
-                }
-
-                // Different track: end the current one, start the new one
-                if (current) {
-                    audio.pause();
-                    audio.currentTime = 0;
-                    setBtn(current, false);
-                }
-                current = btn;
-                audio.src = btn.dataset.src;
-                pTitle.textContent = btn.dataset.title;
-                const rel = btn.closest('.item')?.querySelector('h3');
-                pRelease.textContent = rel ? rel.textContent : '';
-                pSeek.value = 0;
-                pTime.textContent = '0:00';
-                pDur.textContent = '0:00';
-                showPlayer();
-                play();
-            });
-
-            // Player bar controls
-            pToggle.addEventListener('click', () => {
-                if (!current) return;
-                audio.paused ? play() : audio.pause();
-            });
-
-            pSeek.addEventListener('pointerdown', () => { seeking = true; });
-            pSeek.addEventListener('pointerup', () => { seeking = false; });
-            pSeek.addEventListener('input', () => {
-                if (audio.duration) audio.currentTime = (pSeek.value / 100) * audio.duration;
-                pTime.textContent = fmt(audio.currentTime);
-            });
-
-            // Audio events
-            audio.addEventListener('play', sync);
-            audio.addEventListener('pause', sync);
-            audio.addEventListener('ended', sync);
-            audio.addEventListener('error', sync);
-            audio.addEventListener('loadedmetadata', () => { pDur.textContent = fmt(audio.duration); });
-            audio.addEventListener('timeupdate', () => {
-                pTime.textContent = fmt(audio.currentTime);
-                if (!seeking && audio.duration) pSeek.value = (audio.currentTime / audio.duration) * 100;
-            });
-        })();
-    </script>
     <script src="js/nav.js"></script>
+    <script src="js/releases.js"></script>
 </body>
-
 </html>
