@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dan Langa — Projects</title>
 
-  <!--swap font code here from Google Fonts, then change css file -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -20,14 +19,12 @@
 </head>
 
 <body data-page="home">
-  <!--mobile only-->
   <div class="mobile-bar">
          <a class="title" href="index.html">
         <span class="title-name" style="padding:0.5rem">DAN LANGA</span>
       </a>
     <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="sidebar">Menu</button>
   </div>
-  <!--universal-->
   <div class="overlay" data-overlay></div>
   <div class="layout">
     <aside class="sidebar" id="sidebar">
@@ -52,21 +49,76 @@
       <header class="hero">
         <h1>Projects</h1>
       </header>
+
+      <!--
+      ============================================================
+      HOW TO ADD A NEW PROJECT
+      ============================================================
+      1. Below, find "COPY FROM HERE" and "STOP COPYING HERE".
+         Select everything between those two lines and copy it.
+
+      2. Paste it where you want the project to appear:
+         - At the top: right under "PROJECTS START BELOW THIS LINE"
+         - At the bottom: right above "PROJECTS END ABOVE THIS LINE"
+         - In between: after any project's closing </article> line
+
+      3. Replace everything written in CAPITALS inside [BRACKETS],
+         including the brackets themselves.
+         Example:  <h3>[PROJECT NAME]</h3>  becomes  <h3>Other Faces</h3>
+
+      4. Save the file, open the page in your browser, and check
+         the text and click the link.
+
+      TIPS
+      - Only change the bracketed text. Keep the < > symbols and
+        quotation marks exactly as they are.
+      - Text between the arrow-style comment markers is a note for
+        people. It does not appear on the page.
+      ============================================================
+      -->
+
+      <!-- The <template> tags keep the blank copy hidden on the website.
+           Do not fill in this original. Fill in your pasted copy. -->
+      <template>
+      <!-- ========== COPY FROM HERE ========== -->
+      <article class="item projects">
+        <!-- PROJECT NAME -->
+        <h3>[PROJECT NAME]</h3>
+
+        <!-- DESCRIPTION: a short paragraph about the project -->
+        <p>[DESCRIPTION]</p>
+
+        <!-- LINK: paste the full web address (starts with https://).
+             target="_blank" opens it in a new tab. For a page on this
+             website, use its file name (like fugue-state.html) and
+             delete target="_blank".
+             No link? Delete the whole line starting with <a -->
+        <a href="[WEB ADDRESS]" target="_blank">Website ↗</a>
+      </article>
+      <!-- ========== STOP COPYING HERE ========== -->
+      </template>
+
+      <!-- ********** PROJECTS START BELOW THIS LINE ********** -->
+
       <article class="item projects">
         <h3>Fugue State</h3>
         <p>Led by composer and producer Dan Langa, Fugue State tears music apart in search of ghosts. Manipulated recordings turn into spectral collages — saxophone ambient meets crumbling art song meets elegantly fried motherboard remixes. A process of hunting for phantom sounds, tearing apart the house – an aural Gordon Matta-Clark. The haunting, then the hunting.</p>
         <a href="fugue-state.html">Website ↗</a>
       </article>
+
       <article class="item projects">
         <h3>Other Faces</h3>
         <p>A multimedia electroacoustic trio fusing visual and auditory textures into radiant, expansive work. Bound by a shared curiosity to push tonality into textural and visual territory, the trio builds its music through sonic exploration and meticulous electronic crafting.</p>
         <a href="https://otherfacesband.com" target="_blank">Website ↗</a>
       </article>
+      
       <article class="item projects">
         <h3>cmntx records</h3>
         <p>A New York City-based label committed to supporting artists with distinctive, multifaceted outputs. cmntx was founded in 2021 by four composers whose backgrounds didn't simply fit into just the "classical" tradition, and sought to help document the work of other non-traditional artists in our community. Our projects often cross lines and limitations of genre, aesthetic, and medium.</p>
         <a href="https://www.cmntxrecords.com/" target="_blank">Website ↗</a>
       </article>
+
+      <!-- ********** PROJECTS END ABOVE THIS LINE ********** -->
     </main>
   </div>
   <script src="js/nav.js"></script>

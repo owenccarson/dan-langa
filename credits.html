@@ -65,7 +65,7 @@
         }
 
         .filters button.is-active {
-              background: #837a74; /* same as the button; swap for a darker shade if you like */
+              background: #837a74; 
     color: #fff;
     padding:0px 4px;
     border-radius: 4px;
@@ -123,6 +123,70 @@
                 <button type="button" data-filter="podcast" aria-pressed="false">PODCAST</button>
                 <button type="button" data-filter="film" aria-pressed="false">FILM/TV/VIDEO</button>
             </nav>
+
+            <!--
+            ============================================================
+            HOW TO ADD A NEW CREDIT
+            ============================================================
+            1. Put the cover image in:  assets/images/
+            2. Copy everything between "COPY FROM HERE" and
+               "STOP COPYING HERE".
+            3. Paste it right under "NEW CREDITS GO BELOW THIS LINE"
+               to show it first.
+            4. Replace everything in CAPITALS inside [BRACKETS],
+               including the brackets. Keep the < > symbols and
+               quotation marks. Fill in your copy, not the blank one.
+            5. Save, open the page, and click the filter buttons to
+               check the new credit appears under the right ones.
+
+            FILTER WORDS (for data-category)
+              Button on page     Type this
+              MIXING             mixing
+              MASTERING          mastering
+              ENGINEERING        engineering
+              PRODUCTION         production
+              COMPOSITION        composition
+              PODCAST            podcast
+              FILM/TV/VIDEO      film
+            Use lowercase, with a space between words and no commas.
+            Example:  data-category="composition production mixing"
+            Every credit shows under ALL automatically.
+            ============================================================
+            -->
+
+            <!-- The <template> tags keep the blank copy hidden on the website. -->
+            <template>
+            <!-- ========== COPY FROM HERE ========== -->
+            <article class="item credits" data-category="[FILTER WORDS]">
+
+                <!-- COVER IMAGE. No image? Use placeholder.avif as the file name
+                     and add  style="opacity:0.25"  right after  <img  -->
+                <div class="img">
+                    <img src="./assets/images/[IMAGE FILE NAME]" alt="[TITLE] album art">
+                </div>
+
+                <!-- TITLE, then ARTIST (or director, school, company) -->
+                <div class="release">
+                    <h3>[TITLE]</h3>
+                    <p>[ARTIST NAME]</p>
+                </div>
+
+                <!-- LINK. Change "Bandcamp" if it goes somewhere else.
+                     No link? Delete only the part from <a to </a>
+                     and keep the <div ...></div> around it. -->
+                <div class="release-btn"><a href="[FULL WEB ADDRESS]" target="_blank"
+                        rel="noopener noreferrer">Bandcamp ↗</a></div>
+
+                <!-- ROLES shown on the page, separated by commas.
+                     Example: Composer, Producer, Mix -->
+                <div class="item-end">
+                    <p>[ROLES]</p>
+                </div>
+            </article>
+            <!-- ========== STOP COPYING HERE ========== -->
+            </template>
+
+            <!-- ********** NEW CREDITS GO BELOW THIS LINE ********** -->
             <article class="item credits" data-category="production engineering mixing">
                 <div class="img">
                     <img src="./assets/images/other.avif" alt="Other Faces album art">

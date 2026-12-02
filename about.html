@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dan Langa — About</title>
 
-  <!--swap font code here from Google Fonts, then change css file -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -20,14 +19,12 @@
 </head>
 
 <body data-page="home">
-  <!--mobile only-->
   <div class="mobile-bar">
     <a class="title" href="index.html">
       <span class="title-name" style="padding:0.5rem">DAN LANGA</span>
     </a>
     <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="sidebar">Menu</button>
   </div>
-  <!--universal-->
   <div class="overlay" data-overlay></div>
   <div class="layout">
     <aside class="sidebar" id="sidebar">
@@ -49,10 +46,33 @@
       </nav>
     </aside>
     <main class="content" id="main">
+      <!--
+      ============================================================
+      HOW TO EDIT THIS PAGE
+      ============================================================
+      - Change only the words you see on the page and web addresses.
+        Keep the < > symbols and quotation marks.
+      - Notes like this one do not appear on the page.
+      - Save, then check the page in your browser and click any
+        link you changed.
+
+      You can edit: the photo, the bio, and the press quotes.
+      Each has its own note below.
+      ============================================================
+      -->
       <header class="hero">
         <h1>About</h1>
         <br>
 
+        <!-- PHOTO: put the new image in assets/images/ and change
+             headshot.avif to its exact file name. Change the name in
+             "Photo credit" to match the photographer.
+
+             BIO: it is in two blocks, each starting <p class="lede">
+             and ending </p>. Edit the text between them.
+             To start a new paragraph, type <br><br>
+             To add a link inside the text:
+             <a href="WEB ADDRESS" target="_blank">WORDS TO CLICK</a> -->
         <div class="about">
           <div><img style="max-width:200px" src='./assets/images/headshot.avif'>
             <p class="caption">Photo credit Alex S.K.
@@ -112,6 +132,23 @@
       <h2
         style="text-align: left; width: 100%; font-size:.9rem; max-width:800px; color:rgb(145, 130, 117); font-weight:400">
         SELECTED PRESS</h2>
+      <!-- PRESS: to add one, copy between "COPY FROM HERE" and
+           "STOP COPYING HERE", paste it under "NEW PRESS GOES BELOW
+           THIS LINE" (to show it first), and replace the CAPITALS in
+           [BRACKETS], including the brackets. To remove one, delete
+           from its <article to its </article>. -->
+
+      <!-- The <template> tags keep the blank copy hidden on the website. -->
+      <template>
+      <!-- ========== COPY FROM HERE ========== -->
+      <article class="item press">
+        <p>"[QUOTE]" - <a href="[FULL WEB ADDRESS]" target="_blank">[PUBLICATION NAME]</a>
+        </p>
+      </article>
+      <!-- ========== STOP COPYING HERE ========== -->
+      </template>
+
+      <!-- ********** NEW PRESS GOES BELOW THIS LINE ********** -->
       <article class="item press">
         <p>Aidan Koch and Dan Langa Interview feature on <a
             href="https://www.talkhouse.com/aidan-koch-and-dan-langa-are-building-their-archives/"
@@ -150,7 +187,6 @@
         <p>"...deeply grounding, both sonically and in premise." - <a
             href="https://www.palmsout.net/2026/from-the-mailbox-38/" target="_blank">Palms Out Sound</a>
         </p>
-      </article>
       </article>
       <article class="item press">
         <p>Weekly New Tracks Round-Up in <a

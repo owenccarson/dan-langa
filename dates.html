@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Dan Langa — Dates</title>
 
-    <!--swap font code here from Google Fonts, then change css file -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -20,7 +19,6 @@
 </head>
 
 <body data-page="home">
-    <!--mobile only-->
     <div class="mobile-bar">
         <a class="title" href="index.html">
         <span class="title-name" style="padding:0.5rem">DAN LANGA</span>
@@ -53,25 +51,51 @@
             <header class="hero">
                 <h1>Dates</h1>
             </header>
+            <!--
+            ============================================================
+            HOW TO UPDATE THIS PAGE
+            ============================================================
+            Replace everything in CAPITALS inside [BRACKETS], including
+            the brackets. Keep the < > symbols and quotation marks.
+            Copy only the lines between "COPY FROM HERE" and
+            "STOP COPYING HERE". Fill in your copy, not the blank one.
+            Save, then check the page in your browser.
+
+            A) NEW UPCOMING EVENT: use TEMPLATE A just below.
+            B) EVENT HAS HAPPENED: add one line under its year in PAST
+               (see TEMPLATE B), then delete its whole upcoming block,
+               from <article to </article>.
+            C) FIRST PAST EVENT OF A NEW YEAR: use TEMPLATE C.
+            ============================================================
+            -->
+
+            <!-- TEMPLATE A: UPCOMING EVENT (hidden on the website)
+                 Paste it among the upcoming events, in date order
+                 (soonest first), between two events or right under the
+                 UPCOMING heading. -->
+            <template>
+            <!-- ========== COPY FROM HERE ========== -->
+            <article class="item date">
+                <div>
+                    <h3>[EVENT NAME]</h3>
+                    <p>[DATE AND TIME, FOR EXAMPLE: Friday, Nov. 20 @ 7:30pm]</p>
+                </div>
+                <div class="filler"></div>
+                <div>
+                    <!-- LINK (tickets, RSVP). No link? Delete the next line only. -->
+                    <a href="[FULL WEB ADDRESS]" target="_blank">[LINK TEXT, FOR EXAMPLE: Tickets] ↗</a>
+                </div>
+                <div class="item-end">
+                    <p>[CITY, STATE]</p>
+                </div>
+            </article>
+            <!-- ========== STOP COPYING HERE ========== -->
+            </template>
+
             <h2
                 style="text-align: left; width: 100%; font-size:.9rem; max-width:800px; color:rgb(145, 130, 117); font-weight:400">
                 UPCOMING</h2>
-            <article class="item date">
-                <div>
-                    <h3>Other Faces Album Release Listening Party</h3>
-                    <p>Friday, Nov. 20 @ 7:30pm</p>
-                </div>
-
-                <div class="filler"></div>
-                <div>
-                    <a href="https://partiful.com/e/vCqomFWe4QuV34uch7Oz" target="_blank">RSVP required ↗</a>
-                </div>
-                <div class="item-end">
-
-                    <p>Brooklyn, NY</p>
-                </div>
-
-            </article>
+           
             <article class="item date">
                 <div>
                     <h3>Avaloch Farms Residency</h3>
@@ -85,15 +109,41 @@
 
                     <p>Boscawen, NH</p>
                 </div>
-
             </article>
+
             <br><br>
             <h2
                 style="text-align: left; width: 100%; font-size:.9rem; max-width:800px; color:rgb(145, 130, 117); font-weight:400">
                 PAST</h2>
+
+            <!-- TEMPLATE B: ONE PAST EVENT LINE (hidden on the website)
+                 Paste it directly under the matching <h3>YEAR</h3> line,
+                 so the newest event is first. -->
+            <template>
+            <!-- ========== COPY FROM HERE ========== -->
+                    <p>[EVENT, PERFORMERS, VENUE, CITY, STATE]</p>
+            <!-- ========== STOP COPYING HERE ========== -->
+            </template>
+
+            <!-- TEMPLATE C: NEW YEAR (hidden on the website)
+                 Paste it right under "NEWEST YEAR GOES BELOW THIS LINE".
+                 For more events, copy the whole <p>...</p> line. -->
+            <template>
+            <!-- ========== COPY FROM HERE ========== -->
+            <article class="item date past">
+                <div>
+                    <h3>[YEAR]</h3>
+                    <p>[EVENT, PERFORMERS, VENUE, CITY, STATE]</p>
+                </div>
+            </article>
+            <!-- ========== STOP COPYING HERE ========== -->
+            </template>
+
+            <!-- ********** NEWEST YEAR GOES BELOW THIS LINE ********** -->
             <article class="item date past">
                 <div>
                     <h3>2026</h3>
+                    <p>Other Faces Album Release Listening Party, Brooklyn, NY</p>
                     <p>Okonski w/ Dan Langa, The Iron Horse, Northampton, MA</p>
                     <p>5 College Music Festival, Bezanson Recital Hall, Amherst, MA</p>
                     <p>Millay Arts Residency, Austerlitz, NY</p>
@@ -107,6 +157,7 @@
 
                 </div>
             </article>
+
             <article class="item date past">
                 <div>
                     <h3>2025</h3>
@@ -119,6 +170,7 @@
                     <p>BEAM performed by Bard Percussion Studio, Bitó Performance Space, Annandale-on-Hudson, NY</p>
                 </div>
             </article>
+
             <article class="item date past">
                 <div>
                     <h3>2024</h3>
@@ -126,7 +178,6 @@
                     <p>Sō Labs solo performance, Sō Percussion Studio, Brooklyn, NY</p>
                     <p>Metropolis Ensemble Biophony Pop-Up, Morningside Heights, New York, NY</p>
                 </div>
-            </article>
             </article>
             <article class="item date past">
                 <div>
@@ -136,6 +187,7 @@
 <p>May 13, 2023 | Lovells Island performed by Isabel Ong | Duende, Buffalo, NY</p>
                 </div>
             </article>
+
             <article class="item date past">
                 <div>
                     <h3>2022</h3>
@@ -175,6 +227,7 @@
                   <p>Deliquesce performed by Minato Sakamoto, Virtual Boston New Music Festival</p>
 <p>Duhkha performed by Sheherazade Quartet, Du Vert a L’Infini, Fresne-Saint-Mamès, France</p>
 <p>Estuary premiered by NYU Woodwinds Summer Festival, digital premiere</p>
+                </div>
             </article>
             <article class="item date past">
                 <div>
@@ -183,6 +236,7 @@
 <p>Toward Fiction premiere by Sam Ber, percussion, Dan Langa, electronics, Provincetown Playhouse, New York, NY</p>
 <p>harbor premiere by DeLane Doyle, percussion, Dan Langa, piano & electronics, Provincetown Playhouse, New York, NY</p>
 <p>All 4 One, One 4 All premiered at the NYU Youth Music Festival, Frederick Loewe Theater, New York, NY</p>
+                </div>
             </article>
             <article class="item date past">
                 <div>
@@ -193,6 +247,7 @@
 <p>Refraction performed by Phuong-Nghi Pham, piano, Coolidge Cage, Amherst, MA
 Humor Me, Please premiered by Mimi Harding, flute, University of South Carolina, Columbia, SC</p>
 <p>The Passion of Joan of Arc premiered at Amherst College, Buckley Recital Hall, Amherst, MA</p>
+                </div>
             </article>
             <article class="item date past">
                 <div>
@@ -201,13 +256,14 @@ Humor Me, Please premiered by Mimi Harding, flute, University of South Carolina,
 <p>Prelude To A Kiss premiered by the Amherst College Jazz Ensemble, Buckley Recital Hall, Amherst, MA</p>
 <p>Eugene premiered by Phoenix Down Trio, Fresh Inc Festival, Bedford Concert Hall, Kenosha, WI</p>
 <p>Lens East premiered by Zodiac Trio, The Center for Humanistic Inquiry, Amherst, MA</p>
+                </div>
             </article>
             <article class="item date past">
                 <div>
                     <h3>2016</h3>
                  <p>Vignettes premiered by John McDonald, piano, Buckley Recital Hall, Amherst, MA</p>
 <p>A Measuring Worm premiered by Wet Ink Ensemble, Buckley Recital Hall, Amherst, MA</p>
-
+                </div>
             </article>
         </main>
     </div>

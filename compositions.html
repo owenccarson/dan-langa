@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Dan Langa — Compositions</title>
 
-    <!--swap font code here from Google Fonts, then change css file -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -20,7 +19,6 @@
 </head>
 
 <body data-page="home">
-    <!--mobile only-->
     <div class="mobile-bar">
           <a class="title" href="index.html">
         <span class="title-name" style="padding:0.5rem">DAN LANGA</span>
@@ -28,7 +26,6 @@
         <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false"
             aria-controls="sidebar">Menu</button>
     </div>
-    <!--universal-->
     <div class="overlay" data-overlay></div>
     <div class="layout">
         <aside class="sidebar" id="sidebar">
@@ -53,6 +50,53 @@
             <header class="hero">
                 <h1>Compositions</h1>
             </header>
+
+            <!--
+            ============================================================
+            HOW TO ADD A NEW COMPOSITION
+            ============================================================
+            1. Copy everything between "COPY FROM HERE" and
+               "STOP COPYING HERE".
+            2. Find the section: LARGE CHAMBER, SMALL CHAMBER or SOLO.
+               Paste right under the heading's closing </h2> to show
+               the piece first, or after any </article> in that section.
+               Pieces are listed newest first.
+            3. Replace everything in CAPITALS inside [BRACKETS],
+               including the brackets. Keep the < > symbols and
+               quotation marks. Fill in your copy, not the blank one.
+            4. Delete any optional part you don't need.
+            5. Save, open the page, and check the Program Note and links.
+            ============================================================
+            -->
+
+            <!-- The <template> tags keep the blank copy hidden on the website. -->
+            <template>
+            <!-- ========== COPY FROM HERE ========== -->
+            <article class="item">
+                <div class="composition">
+                    <!-- TITLE, YEAR, LENGTH, INSTRUMENTS -->
+                    <h3>[TITLE]</h3>
+                    <p>[YEAR] | [NUMBER] minutes<br>for [INSTRUMENTS]</p>
+
+                    <!-- PROGRAM NOTE (optional). To remove it, delete from
+                         <details to </details>. For another paragraph, add
+                         another <p>...</p> line. -->
+                    <details class="program-note">
+                        <summary>Program Note</summary>
+                        <p>[PROGRAM NOTE TEXT]</p>
+                    </details>
+                </div>
+
+                <!-- LINKS (optional). Delete the whole line for any link you
+                     don't have. Keep the <div> and </div> even with no links. -->
+                <div class="item-end" style="align-self: flex-start; margin-top:1.25rem;">
+                    <a href="[RECORDING WEB ADDRESS]" target="_blank">Recording ↗</a><br>
+                    <a href="[VIDEO WEB ADDRESS]" target="_blank">Video ↗</a><br>
+                    <a href="[SCORE WEB ADDRESS]" target="_blank">Purchase Score ($[PRICE]) ↗</a><br>
+                </div>
+            </article>
+            <!-- ========== STOP COPYING HERE ========== -->
+            </template>
             <h2
                 style="text-align: left; width: 100%; font-size:.9rem; max-width:800px; color:rgb(145, 130, 117); font-weight:400">
                 LARGE CHAMBER</h2>
@@ -253,9 +297,9 @@
 
                     <details class="program-note">
                         <summary>Program Note</summary>
-                        <p>This piece creates a transition between Gÿgory Ligeti’s “Étude 5: Arc-en-ciel” from Etudes
+                        <p>This piece creates a transition between György Ligeti’s “Étude 5: Arc-en-ciel” from Etudes
                             Pour
-                            Piano and Issac Albéniz’s “Evocacion” from Iberia - Book 1. Sitting with these two pieces,
+                            Piano and Isaac Albéniz’s “Evocacion” from Iberia - Book 1. Sitting with these two pieces,
                             I found three or four impactful moments within each work. The shared characteristic of each
                             of these moments was the feeling of harmonic stasis. The composers allowed the listener to
                             bask in a sonority used in the context of otherwise restless harmonic palettes. I sat with

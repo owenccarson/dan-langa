@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fugue State</title>
 
-  <!--swap font code here from Google Fonts, then change css file -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -139,6 +138,13 @@
   }
 </style>
 
+<!-- HOW TO EDIT THIS PAGE
+     - Change the visible words, file names and web addresses only.
+       Leave the < > symbols, quotation marks, <style> and <script> alone.
+     - Search for "EDIT:" to jump to each section.
+     - Save, then check the page in your browser (play a track, click
+       "More..." through to "Less...", and click any link you changed).
+     - Notes like this one do not appear on the page. -->
 <body data-page="home">
 
   <div class="layout">
@@ -159,6 +165,7 @@
         <br>
         <br>
 
+        <!-- EDIT: ALBUM TITLE, release date, label, and Bandcamp / streaming links -->
         <h2 style="font-size:1rem;text-align:center"><strong>AFTER NOTHING COMES</strong></h2>
 
 
@@ -168,9 +175,14 @@
         </p>
         <br>
         <div class="album-grid" style="display:grid; grid-template-columns: repeat(2, 1fr)">
+          <!-- EDIT: ALBUM COVER. Image files go in assets/images/ -->
           <div><img src="./assets/images/after_high.avif"></div>
           <div>
             <div class="tracks">
+              <!-- EDIT: TRACKLIST. Each track runs from <p> to </p>. To add one, copy a
+                                 whole track and paste it where it belongs. Change the audio file
+                                 path (data-src) and the track name, which appears 3 times.
+                                 File names must match exactly. -->
               <p style="color:#6c6461">TRACKLIST</p>
               <p><button type="button" class="track-btn"
                   data-src="assets/audio/after_nothing_comes/01-Fugue State-warmer-(master 24-48).mp3"
@@ -214,6 +226,7 @@
         <br>
         <div class="notes-grid" style="display:grid; grid-template-columns: repeat(2, 1fr);gap:2rem;">
           <div>
+            <!-- EDIT: LINER NOTES. <br><br> starts a new paragraph. -->
             <p style="color:#6c6461">LINER NOTES</p>
             <div style="font-size:.7rem;">
               In 1953 a young Robert Rauschenberg approached an already revered William De Kooning in his corner of
@@ -280,6 +293,8 @@
             </div>
           </div>
           <div class="side-col" style="padding-left:2rem">
+            <!-- EDIT: SINGLES. To add one, copy from <div style="display:flex... to its
+                           </div>, paste it below another, and change the image file and name. -->
             <p style="color:#6c6461">SINGLES</p>
             <div style="display:flex;flex-direction:row; align-items:center;gap:1rem;margin-bottom:1rem;"><img
                 style="max-width:80px" src='assets/images/we_are_lasting.avif'>
@@ -300,6 +315,9 @@
             </div>
             <br>
             <br>
+            <!-- EDIT: VIDEOS. To swap a video, replace only the code after /embed/
+                           with the new video's ID. In youtube.com/watch?v=ABC123 the ID is ABC123.
+                           To add one, copy from <iframe to </iframe>. -->
             <p style="color:#6c6461">VIDEOS</p>
             <iframe width="100%" height="200" src="https://www.youtube.com/embed/GNEEDBAq8Lc?si=EsChIYLaeZv_JOVo"
               title="YouTube video player" frameborder="0"
@@ -314,6 +332,7 @@
             <div>
               <br>
               <br>
+              <!-- EDIT: CREDITS. One credit per line, with <br> at the end of the line. -->
               <p style="color:#6c6461">CREDITS</p>
               <div style="font-size:0.7rem; font-weight:400">
                 Released on Switch Hit Records
@@ -358,6 +377,9 @@
         <hr>
         <br> <br>
         <br>
+        <!-- EDIT: ABOUT FUGUE STATE. You can change the story text. Keep the
+                     <button>, <span> and id="about-..." parts as they are, or the
+                     "More..." and "Less..." buttons will stop working. -->
         <h2 style="font-size:1rem;text-align:center"><strong>ABOUT FUGUE STATE</strong></h2>
         <br>
         <div style="max-width:650px; margin:auto;">
@@ -439,6 +461,7 @@
 
 
     </main>
+    <!-- AUDIO PLAYER: no editing needed -->
     <div class="player" id="player" role="region" aria-label="Audio player" inert>
       <button type="button" class="player-btn" id="player-toggle" aria-label="Play">▶</button>
       <div class="player-info" aria-live="polite">
@@ -452,6 +475,7 @@
     </div>
   </div>
 
+  <!-- SCRIPTS: these run the "More..." buttons and the audio player. No editing needed. -->
   <script>
     (function () {
       var chunks = document.querySelectorAll('.about-chunk');
@@ -584,6 +608,7 @@ const PLAY = '\u25B6\uFE0E', PAUSE = '\u275A\u275A';
       });
     })();
   </script>
+  <!-- IMAGE CREDIT for the background. Update only if the background image changes. -->
   <div style="text-align:right; padding:.5rem;color:grey; font-size:0.5rem;"><a
       href="https://www.vecteezy.com/free-photos/black-and-white-watercolor-background">Black And White Watercolor
       Background Stock photos by Vecteezy</a></div>
