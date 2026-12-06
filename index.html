@@ -23,7 +23,17 @@
     <!-- FIXME: should this be in the handwritten font? -->
     <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="sidebar">Menu</button>
   </div>
-  <!--universal-->
+
+
+  <!-- mobile layout -->
+  <div class="mobile-layout">
+    <img src="./assets/images/computers.avif"></img><br>
+    <p><strong>Dan Langa</strong> is a Northampton,
+      MA-based composer, producer, recording and mix engineer primarily
+      focused on electroacoustic music that explores vivid, bold textures.</p>
+  </div>
+
+  <!-- desktop layout -->
   <div class="overlay" data-overlay></div>
   <div class="layout">
     <aside class="sidebar" id="sidebar">
@@ -31,50 +41,77 @@
         <span class="title-name">DAN LANGA</span>
       </a>
       <nav class="nav" data-nav aria-label="Primary">
-        <a href="releases.html">Releases</a>
-        <a href="projects.html">Projects</a>
-        <a href="compositions.html">Compositions</a><a href="credits.html">Credits</a>
-        <a href="dates.html">Dates</a>
+        <a href="releases.html" data-link="releases">Releases</a>
+        <a href="projects.html" data-link="projects">Projects</a>
+        <a href="compositions.html" data-link="compositions">Compositions</a>
+        <a href="credits.html" data-link="credits">Credits</a>
+        <a href="dates.html" data-link="dates">Dates</a>
         <hr>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+        <a href="about.html" data-link="about">About</a>
+        <a href="contact.html" data-link="contact">Contact</a>
         <hr>
-        <a href="store.html">Store ↗</a>
-        <a href="newsletter.html">Newsletter ↗</a>
+        <a href="https://danlanga.bandcamp.com/merch" data-link="store">Store ↗</a>
+        <a href="https://danlanga.us16.list-manage.com/subscribe?u=081a6517eb65f5830fa1c7b0c&id=927f4ac011"
+          data-link="newsletter">Newsletter ↗</a>
       </nav>
     </aside>
     <main class="content" id="main">
       <div class="room-container">
         <div class="noise-filter">
-          <img class="room-bg" src="./assets/images/living-room/diorama-emptywindow-dooredit.png" />
+          <img class="room-bg" src="./assets/images/living-room/diorama-emptywindow-dooredit-calendar.png" />
           <video autoplay loop muted playsinline width="25%" class="grass-window">
             <source src="/assets/images/living-room/grass-window.mp4" type="video/mp4">
             n/a
           </video>
-          <a href="./releases.html" class="room-item cassette02">
+          <!-- <video autoplay loop muted playsinline width="100%" class="grass-bg">
+            <source src="/assets/images/living-room/grass-bg.mov" type="video/mp4">
+            n/a
+          </video> -->
+          <a href="./releases.html" class="room-item cassette02" data-link="releases">
             <img class="room-item" src="./assets/images/living-room/cassette02.png" />
           </a>
-          <a href="./contact.html" class="room-item etch">
+          <a href="./compositions.html" class="room-item etch" data-link="compositions">
             <img class="room-item" src="./assets/images/living-room/etch.png" />
           </a>
-          <a href="./releases.html" class="room-item cassette01">
+          <a href="./" class="room-item cassette01" data-link="">
             <img class="room-item" src="./assets/images/living-room/cassette01.png" />
           </a>
-          <a href="./fugue-state.html" class="room-item poster">
+          <a href="./projects.html" class="room-item bookshelf" data-link="projects">
+            <img class="room-item" src="./assets/images/living-room/bookshelf.png" />
+          </a>
+          <!-- COULD GO TO BANDCAMP STORE OR DIRECT TO LOCAL FUGUE STATE PAGE -->
+          <a href="https://danlanga.bandcamp.com/merch" class="room-item poster" data-link="store">
             <img class="room-item" src="./assets/images/living-room/poster-clipped.png" />
           </a>
-          <div class="intro-card">
-            <strong>Dan Langa</strong> is a Northampton,
-            MA-based composer, producer, recording and mix engineer primarily
-            focused on electroacoustic music that explores vivid, bold textures.
-          </div>
+          <a href="./projects.html" class="room-item plate" data-link="credits">
+            <img class="room-item" src="./assets/images/living-room/plate.png" />
+          </a>
+          <a href="./dates.html" class="room-item calendar" data-link="dates">
+            <img class="room-item" src="./assets/images/living-room/calendar.png" />
+          </a>
+          <a href="" class="room-item facecard" data-link="facecard">
+            <img class="room-item" src="./assets/images/living-room/face-card.png" />
+          </a>
+          <a href="" class="room-item sevencard" data-link="sevencard">
+            <img class="room-item" src="./assets/images/living-room/seven-card.png" />
+          </a>
+          <a href="" class="room-item ninecard" data-link="ninecard">
+            <img class="room-item" src="./assets/images/living-room/nine-card.png" />
+          </a>
+          <img class="room-item couch" src="./assets/images/living-room/couch.png" />
+          <img class="room-item table" src="./assets/images/living-room/table.png" />
+        </div>
+        <div class="intro-card">
+          <strong>Dan Langa</strong> is a Northampton,
+          MA-based composer, producer, recording and mix engineer primarily
+          focused on electroacoustic music that explores vivid, bold textures.
         </div>
 
       </div>
-
     </main>
   </div>
   <script src="js/nav.js"></script>
+  <script src="js/living-room.js"></script>
 </body>
 
 </html>
